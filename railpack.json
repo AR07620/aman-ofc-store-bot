@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "deploy": {
+    "startCommand": "python \"aman_ofc_store_bot(20261021-113329).py\""
+  }
+}
